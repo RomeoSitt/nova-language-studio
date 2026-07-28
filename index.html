@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="NOVA — студия английского, где язык становится инструментом для жизни." />
+    <title>NOVA — английский, который двигает</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      /* Активный выбор — спокойный синий. Коралловый остаётся для наведения. */
+      .mode-card.active { background: var(--blue); color: var(--cream); transform: none; box-shadow: inset 0 0 0 2px var(--lime); }
+      /* Более плотный ритм: меньше пустоты, больше содержания в одном экране. */
+      .hero { min-height: auto; padding-bottom: 60px; }
+      .hero-title { font-size: clamp(4.1rem, 7.6vw, 7.5rem); }
+      .statement { padding: 105px 0 110px; }
+      .statement h2 { font-size: clamp(3.3rem, 6.1vw, 6rem); }
+      .modes { padding: 68px 0 72px; }
+      .route { margin-top: 42px; padding: 34px; }
+      .lab { padding: 105px 0; }
+      .stories { padding: 110px 0; }
+      .final { padding: 90px 0 60px; }
+      @media (max-width: 720px) { .statement, .stories { padding: 78px 0; } .lab { padding: 80px 0; } }
+    </style>
+  </head>
+  <body>
+    <div class="intro" aria-hidden="true"><span>NOVA</span><i></i></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="nav shell">
+      <a class="logo" href="#top">NOVA<span>®</span></a>
+      <nav aria-label="Основная навигация">
+        <a href="#format">Формат</a><a href="#path">Программа</a><a href="#stories">Истории</a>
+      </nav>
+      <button class="nav-cta open-form">Начать →</button>
+    </header>
+
+    <main id="top">
+      <section class="hero shell">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">английский без школьной пыли <b>01—24</b></p>
+          <h1 class="hero-title"><span class="reveal">Язык,</span> <em class="reveal delay-1">который</em><br /><span class="reveal delay-2">двигает.</span></h1>
+          <p class="hero-text reveal delay-3">Учимся думать, говорить и не зависать на полуслове. Живая студия для тех, кому нужен настоящий язык, а не галочки.</p>
+          <div class="hero-actions reveal delay-4"><button class="pill open-form">Подобрать маршрут <span>↗</span></button><a class="text-link" href="#format">Смотреть, как это работает <i>↓</i></a></div>
+        </div>
+        <div class="hero-art reveal delay-2" data-tilt>
+          <img src="hero-nova.png" alt="Абстрактное пространство студии NOVA" />
+          <div class="art-sticker">speak<br />freely <span>✳</span></div>
+          <div class="art-caption">NOVA / OPEN<br />STUDIO / 2026</div>
+        </div>
+        <div class="hero-bottom"><span>SCROLL TO UNLOCK</span><i></i><span>ОМСК · ОНЛАЙН</span></div>
+      </section>
+
+      <section class="statement shell" id="format">
+        <p class="eyebrow reveal">не «выучить к лету», а присвоить себе</p>
+        <h2 class="split-lines">Мы собираем язык<br />из <em>твоих</em> интересов.</h2>
+        <div class="statement-side reveal"><p>Музыка, дизайн, игры, карьера, кино — берём то, что уже цепляет, и на этом строим речь.</p><a class="arrow-link" href="#path">Наш подход <span>↘</span></a></div>
+      </section>
+
+      <section class="modes" id="path">
+        <div class="shell modes-head"><p class="eyebrow reveal">выбери точку входа</p><p class="mono reveal">НАЖМИ НА КАРТОЧКУ — СОБЕРЁМ ПЕРВУЮ НЕДЕЛЮ</p></div>
+        <div class="mode-grid shell">
+          <button class="mode-card active reveal" data-mode="speak"><span>01</span><strong>Говорить<br /><em>смелее</em></strong><i>→</i></button>
+          <button class="mode-card reveal delay-1" data-mode="exam"><span>02</span><strong>Сдать<br /><em>уверенно</em></strong><i>→</i></button>
+          <button class="mode-card reveal delay-2" data-mode="work"><span>03</span><strong>Работать<br /><em>глобально</em></strong><i>→</i></button>
+        </div>
+        <div class="route shell" id="route-card">
+          <div class="route-orbit"></div><p class="eyebrow">ТВОЙ МАРШРУТ</p><h3 id="route-title">Говорить без внутреннего переводчика.</h3><p id="route-copy">Разговорный клуб, быстрые реакции и ситуации из обычной жизни — чтобы английский перестал быть «предметом».</p>
+          <div class="route-meta"><span id="route-time">2 × 75 мин / неделя</span><button class="pill light open-form">Хочу попробовать <span>↗</span></button></div>
+        </div>
+      </section>
+
+      <section class="lab shell">
+        <div class="lab-title"><p class="eyebrow reveal">внутри одной недели</p><h2 class="reveal">Немного<br /><em>хаоса.</em><br />Много речи.</h2></div>
+        <div class="week-list">
+          <article class="week-item reveal"><span>MON / 19:00</span><h3>Small talk, но без cringe</h3><p>Разогреваем язык через реальные диалоги.</p><b>01</b></article>
+          <article class="week-item reveal"><span>WED / 18:30</span><h3>Кино на паузе</h3><p>Разбираем, как звучит живой английский.</p><b>02</b></article>
+          <article class="week-item reveal"><span>SAT / 12:00</span><h3>Open mic club</h3><p>Тренируем голос без оценок и стыда.</p><b>03</b></article>
+        </div>
+      </section>
+
+      <section class="marquee" aria-hidden="true"><div>MAKE ROOM FOR YOUR VOICE <span>✳</span> MAKE ROOM FOR YOUR VOICE <span>✳</span></div></section>
+
+      <section class="stories shell" id="stories">
+        <div class="stories-intro"><p class="eyebrow reveal">после novа</p><h2 class="reveal">Не идеальнее.<br /><em>Свободнее.</em></h2></div>
+        <div class="story-grid">
+          <article class="story story-a reveal"><span>ВЛАД · 18</span><p>«На созвоне с иностранцами перестал репетировать фразы в голове. Просто говорю».</p><i>—</i></article>
+          <article class="story story-b reveal delay-1"><span>СОФИЯ · 16</span><p>«Сдала IELTS на 7.0, но главное — теперь не боюсь ошибиться».</p><i>✳</i></article>
+          <article class="story story-c reveal delay-2"><span>МИША · 21</span><p>«Начал смотреть интервью без субтитров. В какой-то момент это просто случилось».</p><i>↗</i></article>
+        </div>
+      </section>
+
+      <section class="final shell"><p class="eyebrow reveal">места на август</p><h2 class="reveal">Давай узнаем,<br />что у тебя <em>уже</em> получается.</h2><button class="pill big open-form reveal">Записаться на знакомство <span>↗</span></button><p class="fine">Это демо-концепт для портфолио. Форма не отправляет данные.</p></section>
+    </main>
+
+    <footer class="footer shell"><a class="logo" href="#top">NOVA<span>®</span></a><p>Омск · онлайн по всему миру</p><a href="mailto:hello@nova-demo.ru">hello@nova-demo.ru</a><p>© 2026 / демо-проект</p></footer>
+
+    <dialog class="modal" id="modal"><button class="close" aria-label="Закрыть">×</button><p class="eyebrow">ПЕРВОЕ ЗНАКОМСТВО</p><h2>Расскажите<br /><em>пару слов.</em></h2><form id="lead-form"><label>Имя<input required placeholder="Как к вам обращаться?" /></label><label>Что хочется прокачать?<select><option>Начать говорить</option><option>Подготовиться к экзамену</option><option>Английский для работы</option></select></label><button class="pill" type="submit">Отправить <span>↗</span></button></form><p class="form-note">Это демо: данные никуда не уходят.</p></dialog>
+    <script src="script.js"></script>
+  </body>
+</html>
